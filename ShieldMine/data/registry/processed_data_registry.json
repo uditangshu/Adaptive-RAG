@@ -1,0 +1,141 @@
+{
+  "23MI10055": {
+    "8f0a8902-a764-4c67-b34c-ab60a31e9895": {
+      "collection_name": "student_23MI10055_8f0a8902-a764-4c67-b34c-ab60a31e9895",
+      "schema": {
+        "cvGenerate.pdf": {
+          "schema_id": "23MI10055_8f0a8902-a764-4c67-b34c-ab60a31e9895",
+          "content_type": "pdf",
+          "detected_at": "2025-11-04T02:16:56.526575",
+          "entities": [],
+          "confidence": 0.85
+        }
+      },
+      "chunk_count": 8,
+      "file_hashes": [
+        "214164ec701c9975f94b20723b7316dcaa08148578f97e215c42cd520197b235"
+      ],
+      "created_at": "2025-11-04T02:17:06.857482",
+      "last_updated": "2025-11-04T02:17:06.857482",
+      "status": "active"
+    },
+    "55578e09-2594-4d47-a99e-6f957bbc6e3d": {
+      "collection_name": "student_23MI10055_55578e09-2594-4d47-a99e-6f957bbc6e3d",
+      "schema": {
+        "cvGenerate.pdf": {
+          "schema_id": "23MI10055_55578e09-2594-4d47-a99e-6f957bbc6e3d",
+          "content_type": "pdf",
+          "detected_at": "2025-11-04T02:33:53.356699",
+          "entities": [],
+          "confidence": 0.85
+        }
+      },
+      "chunk_count": 8,
+      "file_hashes": [
+        "214164ec701c9975f94b20723b7316dcaa08148578f97e215c42cd520197b235"
+      ],
+      "created_at": "2025-11-04T02:34:03.931047",
+      "last_updated": "2025-11-04T02:34:03.931047",
+      "status": "active"
+    }
+  },
+  "1": {
+    "e85b0ac8-5bd1-4926-ade8-e78ebf1ca41d": {
+      "collection_name": "student_1_e85b0ac8-5bd1-4926-ade8-e78ebf1ca41d",
+      "schema": {
+        "cvGenerate.pdf": {
+          "schema_id": "1_e85b0ac8-5bd1-4926-ade8-e78ebf1ca41d",
+          "content_type": "pdf",
+          "detected_at": "2025-11-04T02:40:06.767843",
+          "entities": [],
+          "confidence": 0.85
+        }
+      },
+      "chunk_count": 8,
+      "file_hashes": [
+        "214164ec701c9975f94b20723b7316dcaa08148578f97e215c42cd520197b235"
+      ],
+      "created_at": "2025-11-04T02:40:24.998781",
+      "last_updated": "2025-11-04T02:40:24.998781",
+      "status": "active"
+    },
+    "f5ef5d39-9b24-466a-9c6b-27b38f2356b9": {
+      "collection_name": "student_1_f5ef5d39-9b24-466a-9c6b-27b38f2356b9",
+      "schema": {
+        "cvGenerate.pdf": {
+          "schema_id": "1_f5ef5d39-9b24-466a-9c6b-27b38f2356b9",
+          "content_type": "pdf",
+          "detected_at": "2025-11-04T02:45:22.751816",
+          "entities": [],
+          "confidence": 0.85
+        }
+      },
+      "chunk_count": 8,
+      "file_hashes": [
+        "214164ec701c9975f94b20723b7316dcaa08148578f97e215c42cd520197b235"
+      ],
+      "created_at": "2025-11-04T02:45:42.244336",
+      "last_updated": "2025-11-04T02:45:42.244336",
+      "status": "active"
+    },
+    "e96cfb50-062b-4b4e-ba23-cbf0966cd3b8": {
+      "collection_name": "student_1_e96cfb50-062b-4b4e-ba23-cbf0966cd3b8",
+      "schema": {
+        "cvGenerate.pdf": {
+          "schema_id": "1_e96cfb50-062b-4b4e-ba23-cbf0966cd3b8",
+          "content_type": "pdf",
+          "detected_at": "2025-11-04T02:55:14.426784",
+          "entities": [],
+          "confidence": 0.85
+        }
+      },
+      "chunk_count": 8,
+      "file_hashes": [
+        "214164ec701c9975f94b20723b7316dcaa08148578f97e215c42cd520197b235"
+      ],
+      "created_at": "2025-11-04T02:55:28.938968",
+      "last_updated": "2025-11-04T02:55:28.938968",
+      "status": "active"
+    },
+    "82640947-e6d5-4f4c-9024-94d242940d21": {
+      "collection_name": "student_1_82640947-e6d5-4f4c-9024-94d242940d21",
+      "schema": {
+        "cvGenerate.pdf": {
+          "schema_id": "1_82640947-e6d5-4f4c-9024-94d242940d21",
+          "content_type": "pdf",
+          "detected_at": "2025-11-04T03:00:16.568708",
+          "entities": [],
+          "confidence": 0.85
+        }
+      },
+      "chunk_count": 8,
+      "file_hashes": [
+        "214164ec701c9975f94b20723b7316dcaa08148578f97e215c42cd520197b235"
+      ],
+      "created_at": "2025-11-04T03:00:32.102741",
+      "last_updated": "2025-11-04T03:00:32.102741",
+      "status": "active"
+    }
+  },
+  "3": {
+    "58922264-6a51-44a5-a57d-08533c5e2e46": {
+      "collection_name": "student_3_58922264-6a51-44a5-a57d-08533c5e2e46",
+      "schema": {
+        "cvGenerate.pdf": {
+          "schema_id": "3_58922264-6a51-44a5-a57d-08533c5e2e46",
+          "content_type": "pdf",
+          "detected_at": "2025-11-04T03:03:36.086311",
+          "entities": [],
+          "confidence": 0.85
+        }
+      },
+      "chunk_count": 8,
+      "file_hashes": [
+        "214164ec701c9975f94b20723b7316dcaa08148578f97e215c42cd520197b235"
+      ],
+      "created_at": "2025-11-04T03:03:48.603080",
+      "last_updated": "2025-11-04T03:03:48.603080",
+      "status": "active"
+    }
+  }
+}

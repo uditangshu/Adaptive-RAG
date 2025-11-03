@@ -1,0 +1,2 @@
+# Make ShieldMine a package
+

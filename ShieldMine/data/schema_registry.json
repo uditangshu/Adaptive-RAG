@@ -1,0 +1,64 @@
+{
+  "23MI10055": {
+    "5c9eb8f3-3a44-4c88-b280-a8956b2fd435": {
+      "schema_id": "23MI10055_5c9eb8f3-3a44-4c88-b280-a8956b2fd435",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T02:15:37.469752",
+      "entities": [],
+      "confidence": 0.85
+    },
+    "8f0a8902-a764-4c67-b34c-ab60a31e9895": {
+      "schema_id": "23MI10055_8f0a8902-a764-4c67-b34c-ab60a31e9895",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T02:16:56.526575",
+      "entities": [],
+      "confidence": 0.85
+    },
+    "55578e09-2594-4d47-a99e-6f957bbc6e3d": {
+      "schema_id": "23MI10055_55578e09-2594-4d47-a99e-6f957bbc6e3d",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T02:33:53.356699",
+      "entities": [],
+      "confidence": 0.85
+    }
+  },
+  "1": {
+    "e85b0ac8-5bd1-4926-ade8-e78ebf1ca41d": {
+      "schema_id": "1_e85b0ac8-5bd1-4926-ade8-e78ebf1ca41d",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T02:40:06.767843",
+      "entities": [],
+      "confidence": 0.85
+    },
+    "f5ef5d39-9b24-466a-9c6b-27b38f2356b9": {
+      "schema_id": "1_f5ef5d39-9b24-466a-9c6b-27b38f2356b9",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T02:45:22.751816",
+      "entities": [],
+      "confidence": 0.85
+    },
+    "e96cfb50-062b-4b4e-ba23-cbf0966cd3b8": {
+      "schema_id": "1_e96cfb50-062b-4b4e-ba23-cbf0966cd3b8",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T02:55:14.426784",
+      "entities": [],
+      "confidence": 0.85
+    },
+    "82640947-e6d5-4f4c-9024-94d242940d21": {
+      "schema_id": "1_82640947-e6d5-4f4c-9024-94d242940d21",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T03:00:16.568708",
+      "entities": [],
+      "confidence": 0.85
+    }
+  },
+  "3": {
+    "58922264-6a51-44a5-a57d-08533c5e2e46": {
+      "schema_id": "3_58922264-6a51-44a5-a57d-08533c5e2e46",
+      "content_type": "pdf",
+      "detected_at": "2025-11-04T03:03:36.086311",
+      "entities": [],
+      "confidence": 0.85
+    }
+  }
+}
